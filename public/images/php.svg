@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <text x="200" y="120" text-anchor="middle" fill="#fff" font-family="Arial Black,sans-serif" font-size="56" font-weight="900">PHP</text>
+  <text x="200" y="190" text-anchor="middle" fill="#c8c8e8" font-family="Segoe UI,sans-serif" font-size="22">Server Side</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="240">
+      <stop stop-color="#777bb4"/>
+      <stop offset="1" stop-color="#4a5080"/>
+    </linearGradient>
+  </defs>
+</svg>

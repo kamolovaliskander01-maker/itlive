@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <circle cx="200" cy="110" r="24" fill="#61dafb"/>
+  <ellipse cx="200" cy="110" rx="80" ry="30" stroke="#61dafb" stroke-width="3" fill="none"/>
+  <ellipse cx="200" cy="110" rx="80" ry="30" stroke="#61dafb" stroke-width="3" fill="none" transform="rotate(60 200 110)"/>
+  <ellipse cx="200" cy="110" rx="80" ry="30" stroke="#61dafb" stroke-width="3" fill="none" transform="rotate(120 200 110)"/>
+  <text x="200" y="190" text-anchor="middle" fill="#fff" font-family="Segoe UI,sans-serif" font-size="28" font-weight="700">React JS</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="240">
+      <stop stop-color="#087ea4"/>
+      <stop offset="1" stop-color="#20232a"/>
+    </linearGradient>
+  </defs>
+</svg>
